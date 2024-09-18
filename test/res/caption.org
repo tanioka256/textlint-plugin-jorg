@@ -1,0 +1,4 @@
+#+caption: this is a caption1.
+#+name: name1
+#+caption: this is a caption2.
+this is a paragraph.

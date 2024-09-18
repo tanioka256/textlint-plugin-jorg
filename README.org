@@ -1,0 +1,5 @@
+* textlint-plugin-jorg
+
+This is a [[https://github.com/textlint/textlint][textlint]] plugin for Org documents. It parses Org documents through Emacs.
+
+Since this plugin uses =jorg-lib.el=, which is maintained by the author personally, only the author can use it at this time.

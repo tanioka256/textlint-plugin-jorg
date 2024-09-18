@@ -1,0 +1,27 @@
+{
+  "name": "textlint-plugin-jorg",
+  "version": "0.1.0",
+  "description": "Textlint plugin for Org mode that parses in Emacs",
+  "license": "MIT",
+  "main": "lib/index.js",
+  "files": ["lib"],
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@textlint/ast-node-types": "^14.2.0",
+    "@textlint/ast-tester": "^14.2.0",
+    "@textlint/types": "^14.2.0",
+    "@types/jest": "^29.5.13",
+    "@types/node": "^22.5.5",
+    "@types/tmp": "^0.2.6",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.6.2"
+  },
+  "dependencies": {
+    "tmp": "^0.2.3"
+  }
+}

@@ -1,0 +1,7 @@
+﻿#+begin_verse
+aaaaa
+bbbbb
+
+*ddddd
+eeeee*
+#+end_verse

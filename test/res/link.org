@@ -1,0 +1,7 @@
+URL is http://example.com/
+
+URL is <http://example.com/>.
+
+URL is [[http://example.com/]].
+
+Refer to [[http://example.com/][title]].

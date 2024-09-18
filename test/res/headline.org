@@ -1,0 +1,16 @@
+* headline 1
+** headline 2                                                         :xxx:
+*** headline 3
+**** headline 4
+***** headline 5
+****** headline 6
+******* headline 7
+******** headline 8
+* TODO headline 1
+** [#B] headline 2
+*** COMMENT headline 3
+**** TODO [#B] headline 4
+*****      TODO      [#B]     COMMENT         headline 5           :yyy:
+****** TODO COMMENT headline 6
+******* [#B] COMMENT headline 7
+******** TODO COMMENT headline 8
